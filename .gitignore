@@ -1,0 +1,27 @@
+# Terraform state — never commit these
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+
+# Terraform working directory
+.terraform/
+
+# Variable files may contain secrets
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Lock file SHOULD be committed — do not ignore it
+# .terraform.lock.hcl
+
+# macOS
+.DS_Store
